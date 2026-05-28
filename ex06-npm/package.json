@@ -1,0 +1,16 @@
+{
+  "name": "ex06-npm",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Projeto criado na aula de Node.js",
+  "dependencies": {
+    "chalk": "^5.6.2"
+  },
+  "type": "module"
+}
